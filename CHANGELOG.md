@@ -211,3 +211,11 @@ Per-session record of work on this site. Newest entries at the bottom.
 
 **Activity:** CV: added a Service & Refereeing section (referee, Journal of Development Economics; grant reviewer, SurveyCTO Primary Data Collection Grant); replaced `static/pdf/Shreya_Chandra_CV.pdf`.
 - CV: 2026 conferences no longer marked scheduled (only STEG 2027 is); "*Scheduled" note moved onto the Conferences & Workshops heading line.
+
+## 2026-12-01
+
+**Activity:** Bio edit in `content/sections/aboutme.md`: "research assistant" → "Research Assistant".
+
+**Decisions:** "digitization and microfinance" → "digital finance and microfinance" (avoids the digitization/digitalization ambiguity).
+
+**Files changed:** `content/sections/aboutme.md`. Not committed or pushed.
